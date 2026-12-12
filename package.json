@@ -39,20 +39,20 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.5",
-    "@nikovirtala/projen-constructs": "^0.5.20",
+    "@nikovirtala/projen-constructs": "^0.5.21",
     "@types/node": "^26",
     "@vitest/coverage-v8": "^5",
     "aws-cdk": "^2",
     "esbuild": "^0.28.2",
-    "projen": "^0.104.31",
+    "projen": "^0.105.33",
     "typescript": "6.0.3",
     "vitest": "^5"
   },
   "dependencies": {
-    "@types/aws-lambda": "^8.10.164",
+    "@types/aws-lambda": "^8.10.165",
     "aws-cdk-lib": "^2.165.0",
     "cdk-lambda-llrt": "^0.1.4",
-    "constructs": "^10.4.3"
+    "constructs": "^10.8.1"
   },
   "pnpm": {},
   "engines": {
